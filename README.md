@@ -7,7 +7,7 @@ A LangGraph-based AI agent that demonstrates building intelligent systems with m
 - 🤖 **Multi-Tool Agent**: Integrates multiple tools for different tasks
   - Guest Information Retrieval
   - Weather Information
-  - GitHub Hub Statistics
+  - Hugging Face Hub Statistics
   - Web Search (DuckDuckGo)
 - 🧠 **LLM Integration**: Built with Hugging Face endpoints and LangChain
 - 📊 **State Management**: Uses LangGraph for sophisticated message flow control
